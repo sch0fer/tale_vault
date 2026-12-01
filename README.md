@@ -6,9 +6,6 @@ A project created for writers and readers to provide a free, open-source, and et
 
 <p align="center">
   <a href="https://choosealicense.com/licenses/mit/"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" /></a>
-  <a href="https://kit.svelte.dev/"><img src="https://img.shields.io/badge/SvelteKit-5-FF3E00.svg?logo=svelte&logoColor=white" alt="SvelteKit" /></a>
-  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-Database-3ECF8E.svg?logo=supabase&logoColor=white" alt="Supabase" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4.svg?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Security-Zero_Knowledge-059669.svg?logo=shieldcheck&logoColor=white" alt="Zero Knowledge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/AI-Zero_AI_Training-0284C7.svg" alt="Zero AI" /></a>
   <a href="#"><img src="https://img.shields.io/badge/FOSS-100%25-blue.svg" alt="FOSS" /></a>
@@ -46,26 +43,6 @@ TaleVault was born to be the exact opposite. Built from the ground up to give cr
 - [ ] Writing Panel (WYSIWYG editor, drafts, publishing)
 - [ ] Client-Side Encryption (Zero-Knowledge policy implementation)
 - [ ] Interactive Reader (Comments, Likes, Dislikes)
-
----
-
-## 📦 Repositories
-
-* 📂 **`tale_vault`:** The core web application, reader, and encrypted writing editor. *(Main Repo)*
-
----
-
-## 💬 Community & Socials
-
-* **Discord:** [Join our Discord server](https://discord.gg/4euP7ctMm)
-
----
-
-## 💖 Support the Mission
-
-TaleVault is free and community-funded. Help us stay independent and cover future hosting, domain, and infrastructure costs:
-
-* [GitHub Sponsors](https://github.com/sponsors/TaleVault)
 
 ---
 
