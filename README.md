@@ -34,7 +34,7 @@ TaleVault was born to be the exact opposite. Built from the ground up to give cr
 
 ## 🛠️ Tech Stack
 
-* **Client:** SvelteKit (Svelte 5), Tailwind CSS, Paraglide JS
+* **Client:** SolidJS, Tailwind CSS, Paraglide JS
 * **Server:** Supabase (PostgreSQL, Auth, RLS)
 * **Security:** Web Crypto API (AES-GCM, RSA/ECC)
 
